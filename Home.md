@@ -38,8 +38,7 @@ Nous devons modifier le range pour que notre resolveur accepte toutes nos requê
 
 <img width="404" height="133" alt="nanoe" src="https://github.com/user-attachments/assets/b773a11a-6218-4678-be41-996fed27fdbc" />
 
-Mais notre client DNS a comme IP 192.168.0.10, il n’est donc effectivement pas dans le bon range d’IP.  
-Nous pouvons soit aller dans le serveur DHCP pour vérifier les IP qu’il attribue et modifier le serveur DNS pour que cela corresponde exactement, soit mettre 192.168.0.0/18 pour que tout potentiel sous-réseau soit pris en compte.
+Notre client DNS a l'Ip 192.168.0.12 il en fait donc pas partie des Ip dans le range , Nous modifions le named.conf en .0 pour donner l'acces a la range necessaire pour notre client DNS.
 
 Je choisis la solution la plus propre et modifie donc le résolveur comme suit :
 

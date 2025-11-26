@@ -20,32 +20,13 @@ Je fais un ping 8.8.8.8 pour verifier une fausse connectivité internet visible 
 
 <img width="991" height="270" alt="wireshark" src="https://github.com/user-attachments/assets/69892334-5530-429d-bcd9-95ef3ef78be7" />
 
-
-Après la description du bug vient la phase d'enquête.  Vous devez récolter un maximum d'indices pour faire la lumière sur le problème rencontré.  Pour cela, à vous d'utiliser les bons outils ! 
-
-Dans ce rapport, pour chaque outil utilisé : 
-
-- Nommez-le
-- Indiquez sur quelle machine (ou lien) vous l'utilisez, et avec quels paramètres 
-- Indiquez quel serait le résultat que vous obtiendriez en situation normale (= _output attendu_)
-- Donnez l'_output obtenu_ (screenshot ou output textuel selon les circonstances)
-- Indiquez ce que vous déduisez de cet output (comparaison output attendu/output obtenu + analyse) 
-
 ### Liste des outils :
 
 - Wireshark,
 - netstat,
-
-
-Selon les cas, vous pourriez aussi utiliser : 
 - ping, 
 - traceroute, 
-- ip a, 
-- dig/nslookup, 
-- affichage de fichiers systèmes, 
-- nmap, ... 
 
-Note : Au stade actuel, vous **ne devez toujours pas** aller **examiner les fichiers de configuration**. Ce sont vos déductions qui vous indiqueront où regarder dans les configs.  
 
 ## 3. Identification et description du problème 
 

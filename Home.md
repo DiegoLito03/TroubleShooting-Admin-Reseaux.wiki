@@ -38,12 +38,7 @@ Modifier le range pour que le résolveur accepte les requêtes des clients DNS. 
 
 Nous pouvons voir :
 
-```
-allow-recursion {
-    192.168.1.0/24;  --> tous les 192.168.1.
-    127.0.0.1/32;    --> pour lui-même
-};
-```
+<img width="747" height="133" alt="nanoe" src="https://github.com/user-attachments/assets/c2f9005b-18e1-4785-b272-c6f96e546162" />
 
 Mais notre client DNS a comme IP 192.168.0.10, il n’est donc effectivement pas dans le bon range d’IP.  
 Nous pouvons soit aller dans le serveur DHCP pour vérifier les IP qu’il attribue et modifier le serveur DNS pour que cela corresponde exactement, soit mettre 192.168.0.0/18 pour que tout potentiel sous-réseau soit pris en compte.

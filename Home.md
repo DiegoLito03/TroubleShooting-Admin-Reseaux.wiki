@@ -36,7 +36,7 @@ Le problème constaté est que le résolveur refuse les requêtes envoyées par 
 
 Nous devons modifier le range pour que notre resolveur accepte toutes nos requêtes client DNS dans /etc/bind/named.conf 
 
-<img width="747" height="133" alt="nanoe" src="https://github.com/user-attachments/assets/c2f9005b-18e1-4785-b272-c6f96e546162" />
+<img width="404" height="133" alt="nanoe" src="https://github.com/user-attachments/assets/b773a11a-6218-4678-be41-996fed27fdbc" />
 
 Mais notre client DNS a comme IP 192.168.0.10, il n’est donc effectivement pas dans le bon range d’IP.  
 Nous pouvons soit aller dans le serveur DHCP pour vérifier les IP qu’il attribue et modifier le serveur DNS pour que cela corresponde exactement, soit mettre 192.168.0.0/18 pour que tout potentiel sous-réseau soit pris en compte.

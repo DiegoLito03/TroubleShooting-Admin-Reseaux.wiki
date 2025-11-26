@@ -30,19 +30,7 @@ Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connecti
 
 ## 3. Identification et description du problème 
 
-Sur base de vos indices, vous devriez à présent arriver à comprendre le problème.  
-
-1. Décrivez et expliquez, sur base d'une synthèse des indices récoltés et des conclusions que vous en avez tiré, une hypothèse expliquant le bug observé. Il doit y avoir un lien clair entre les indices et l'hypothèse.  
-
-
-Exemple fictif et non technique :  
-   * Mon "bug" est la disparition du chocolat de l'armoire à friandise alors qu'il y avait une tablette complète une heure plus tôt.   
-   * J'investigue et récolte un indice : mon fils a du chocolat sur le visage
-   * Hypothèse : mon fils a mangé le chocolat.  
-Ici, le lien entre l'indice observé et l'hypothèse est assez évident. 
-
-
-2. Votre hypothèse devrait vous indiquer une erreur probable dans les configurations.  Allez à présent vérifier dans les fichiers de configuration si elle est correcte.  
+Le problème constaté est que le résolveur refuse les requêtes envoyées par les clients. Il semble en effet qu’il n’accepte pas les demandes provenant de la plage d’adresses IP utilisée par la machine.
 
 ## 4. Proposition de solution 
 Une fois le problème identifié, il faut le corriger.  

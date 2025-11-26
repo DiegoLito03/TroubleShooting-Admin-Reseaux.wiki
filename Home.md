@@ -6,14 +6,14 @@
 Note : Si vous utilisez une IAG pour autre chose que la correction orthographique ou la formulation (ex : rédaction, aide à la résolution de problème, ...), vous devez insérer à la fin de votre rapport un compte-rendu de cet usage (ex : prompts + réponses).  
 
 
-_## 1. Bug Report_
+## 1. Bug Report
 
 Probleme sur reseau local d'entreprise, lorse qu'on essaye de ping www.google.com on tombe sur un message d'erreur:
 
 <img width="720" height="91" alt="googleee" src="https://github.com/user-attachments/assets/7f853599-0168-45cd-b906-154347696984" />
 
  
-_## 2. Collecte des symptômes_
+## 2. Collecte des symptômes
 
 Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connectivité internet visible sur la trame Wireshark puis je fais un ping google pour voir directement les erreurs dans la trame. Je recois un refus du google et je regarde l'adresse du pc Direction : 192.168.0.12
 
@@ -28,7 +28,7 @@ Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connecti
 - traceroute
 
 
-_## 3. Identification et description du problème _
+## 3. Identification et description du problème 
 
 Sur base de vos indices, vous devriez à présent arriver à comprendre le problème.  
 
@@ -44,7 +44,7 @@ Ici, le lien entre l'indice observé et l'hypothèse est assez évident.
 
 2. Votre hypothèse devrait vous indiquer une erreur probable dans les configurations.  Allez à présent vérifier dans les fichiers de configuration si elle est correcte.  
 
-_## 4. Proposition de solution _
+## 4. Proposition de solution 
 Une fois le problème identifié, il faut le corriger.  
 
 - Expliquez les changements effectués pour rétablir l'état attendu du système. 

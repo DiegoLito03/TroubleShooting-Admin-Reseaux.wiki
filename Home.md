@@ -33,7 +33,8 @@ Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connecti
 Le problème constaté est que le résolveur refuse les requêtes envoyées par les clients. Il semble en effet qu’il n’accepte pas les demandes provenant de la plage d’adresses IP utilisée par la machine.
 
 ## 4. Proposition de solution 
-Modifier le range pour que le résolveur accepte les requêtes des clients DNS. Il faut donc aller dans /etc/bind/named.conf pour vérifier cela.  
+
+Nous devons modifier le range pour que notre resolveur accepte toutes nos requêtes client DNS dans /etc/bind/named.conf 
 [config avant résolution](/2_TroubleShooting_DNS/config1.png)
 
 Nous pouvons voir :

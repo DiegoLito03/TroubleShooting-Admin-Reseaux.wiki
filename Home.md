@@ -13,13 +13,6 @@ Probleme sur reseau local d'entreprise, lorse qu'on essaye de ping www.google.co
 
 <img width="720" height="91" alt="googleee" src="https://github.com/user-attachments/assets/7f853599-0168-45cd-b906-154347696984" />
 
-
-
-Il doit donc contenir les informations suivantes : 
-
-- Description du système sur lequel le bug s'est produit (quel OS dans quelle version, quel logiciel dans quelle version, etc.). 
-- Les circonstances dans lesquelles le bug s'est produit (quelles étapes pour arriver au bug?  Quels inputs?)
-- Le bug observé : description du résultat obtenu par rapport au résultat normalement attendu.  
  
 ## 2. Collecte des symptômes
 

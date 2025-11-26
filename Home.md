@@ -16,6 +16,10 @@ Probleme sur reseau local d'entreprise, lorse qu'on essaye de ping www.google.co
  
 ## 2. Collecte des symptômes
 
+
+<img width="991" height="270" alt="wireshark" src="https://github.com/user-attachments/assets/69892334-5530-429d-bcd9-95ef3ef78be7" />
+
+
 Après la description du bug vient la phase d'enquête.  Vous devez récolter un maximum d'indices pour faire la lumière sur le problème rencontré.  Pour cela, à vous d'utiliser les bons outils ! 
 
 Dans ce rapport, pour chaque outil utilisé : 
@@ -28,10 +32,9 @@ Dans ce rapport, pour chaque outil utilisé :
 
 ### Liste des outils :
 
-Dans le cadre de ce cours, vous devez autant que possible utiliser systématiquement :
 - Wireshark,
 - netstat,
-- les logs du/des services concernés 
+
 
 Selon les cas, vous pourriez aussi utiliser : 
 - ping, 

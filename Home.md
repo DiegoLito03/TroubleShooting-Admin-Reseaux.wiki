@@ -42,6 +42,5 @@ Notre client DNS a l'Ip 192.168.0.12 il en fait donc pas partie des Ip dans le r
 
 <img width="405" height="132" alt="nanoo" src="https://github.com/user-attachments/assets/c21f6571-ac46-472e-8ec4-8332e211f7f9" />
 
-Cela est plus propre car cela n’accepte que les 254 adresses du réseau réel, et non des milliers de machines inexistantes qui pourraient potentiellement être utilisées par des personnes malveillantes.
-L’IP 192.168.0.10 est donc maintenant prise en compte dans la plage d’IP.
+Finalement pour verifier que cela marche nous faisons un ping a www.woodytoys.log et nous pouvons voir que les paquets sont biens recus et reenvoyés correctement sans aucune erreur .
 

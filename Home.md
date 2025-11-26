@@ -43,12 +43,8 @@ Nous pouvons soit aller dans le serveur DHCP pour vérifier les IP qu’il attri
 
 Je choisis la solution la plus propre et modifie donc le résolveur comme suit :
 
-```
-allow-recursion {
-    192.168.0.0/24;  --> tous les 192.168.0.
-    127.0.0.1/32;    --> pour lui-même
-};
-```
+<img width="405" height="132" alt="nanoo" src="https://github.com/user-attachments/assets/c21f6571-ac46-472e-8ec4-8332e211f7f9" />
+
 Cela est plus propre car cela n’accepte que les 254 adresses du réseau réel, et non des milliers de machines inexistantes qui pourraient potentiellement être utilisées par des personnes malveillantes.
 L’IP 192.168.0.10 est donc maintenant prise en compte dans la plage d’IP.
 

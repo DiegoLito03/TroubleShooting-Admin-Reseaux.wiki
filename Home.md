@@ -54,11 +54,3 @@ allow-recursion {
 Cela est plus propre car cela n’accepte que les 254 adresses du réseau réel, et non des milliers de machines inexistantes qui pourraient potentiellement être utilisées par des personnes malveillantes.
 L’IP 192.168.0.10 est donc maintenant prise en compte dans la plage d’IP.
 
-### Validation
-
-Je réessaye après le changement et constate que le serveur envoie une requête vers le routeur, ce qui prouve qu’il a accepté la demande (le routeur répond mal car il n’a pas de connexion internet et ne peut donc pas répondre).  
-[trace après résolution](/2_TroubleShooting_DNS/traceFIn.png)
-
-Pour m’en assurer, je ping **www.woodytoys.lab**, et le ping fonctionne bel et bien, ce qui prouve le bon fonctionnement du résolveur et du SOA.  
-![capture](/2_TroubleShooting_DNS/ping%20.png)
-

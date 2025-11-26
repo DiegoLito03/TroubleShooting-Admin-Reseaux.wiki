@@ -9,7 +9,10 @@ Note : Si vous utilisez une IAG pour autre chose que la correction orthographiqu
 
 ## 1. Bug Report
 
-Un bug report permet à l'utilisateur de documenter un problème afin que ceux qui s'occuperont de le résoudre disposent de suffisamment d'informations pour pouvoir reproduire le bug dans leur propre environnement de test.  
+Probleme sur reseau local d'entreprise, lorse qu'on essaye de ping www.google.com on tombe sur un message d'erreur:
+
+<img width="720" height="91" alt="googleee" src="https://github.com/user-attachments/assets/7f853599-0168-45cd-b906-154347696984" />
+
 
 
 Il doit donc contenir les informations suivantes : 

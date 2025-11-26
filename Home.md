@@ -16,7 +16,7 @@ Probleme sur reseau local d'entreprise, lorse qu'on essaye de ping www.google.co
  
 ## 2. Collecte des symptômes
 
-Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connectivité internet visible sur la trame Wireshark puis je fais un ping google pour voir directement les erreurs dans la trame. Je recois un refus du google venant de l'adresse 192.168.0.12
+Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connectivité internet visible sur la trame Wireshark puis je fais un ping google pour voir directement les erreurs dans la trame. Je recois un refus du google et je regarde l'adresse du pc Direction : 192.168.0.12
 
 <img width="991" height="270" alt="wireshark" src="https://github.com/user-attachments/assets/69892334-5530-429d-bcd9-95ef3ef78be7" />
 
@@ -24,6 +24,7 @@ Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connecti
 
 - Wireshark,
 - netstat,
+- named -g, 
 - ping, 
 - traceroute, 
 

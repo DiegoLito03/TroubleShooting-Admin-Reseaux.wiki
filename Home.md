@@ -16,6 +16,7 @@ Probleme sur reseau local d'entreprise, lorse qu'on essaye de ping www.google.co
  
 ## 2. Collecte des symptômes
 
+Je fais un ping 8.8.8.8 pour verifier une fausse connectivité internet visible sur la trame Wireshark puis je fais un ping google pour voir directement les erreurs dans la trame.
 
 <img width="991" height="270" alt="wireshark" src="https://github.com/user-attachments/assets/69892334-5530-429d-bcd9-95ef3ef78be7" />
 

@@ -35,9 +35,6 @@ Le problème constaté est que le résolveur refuse les requêtes envoyées par 
 ## 4. Proposition de solution 
 
 Nous devons modifier le range pour que notre resolveur accepte toutes nos requêtes client DNS dans /etc/bind/named.conf 
-[config avant résolution](/2_TroubleShooting_DNS/config1.png)
-
-Nous pouvons voir :
 
 <img width="747" height="133" alt="nanoe" src="https://github.com/user-attachments/assets/c2f9005b-18e1-4785-b272-c6f96e546162" />
 

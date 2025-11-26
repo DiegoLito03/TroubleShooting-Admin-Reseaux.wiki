@@ -26,7 +26,7 @@ Depuis le pc Direction je fais un ping 8.8.8.8 pour verifier une fausse connecti
 - netstat,
 - named -g, 
 - ping, 
-- traceroute, 
+- traceroute
 
 
 ## 3. Identification et description du problème 

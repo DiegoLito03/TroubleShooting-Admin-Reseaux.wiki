@@ -1,8 +1,7 @@
 # < Titre du travail >
 
-- Auteur(s) : Diego
-- Date : 26-11-25
-- Usage des IAGs : 
+- Auteur(s) : **Diego Ducamp**
+- Date : **26-11-25**
 
 Note : Si vous utilisez une IAG pour autre chose que la correction orthographique ou la formulation (ex : rédaction, aide à la résolution de problème, ...), vous devez insérer à la fin de votre rapport un compte-rendu de cet usage (ex : prompts + réponses).  
 

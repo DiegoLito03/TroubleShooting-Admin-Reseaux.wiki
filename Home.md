@@ -43,3 +43,5 @@ Notre client DNS a l'Ip 192.168.0.12 il en fait donc pas partie des Ip dans le r
 
 Finalement pour verifier que cela marche nous faisons un ping a www.woodytoys.lab et nous pouvons voir que les paquets sont biens recus et reenvoyés correctement sans aucune erreur .
 
+<img width="1100" height="606" alt="woodyToys" src="https://github.com/user-attachments/assets/c2f7cb37-f744-4bdf-a788-35e711c5390d" />
+
